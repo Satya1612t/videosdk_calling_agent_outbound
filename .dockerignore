@@ -1,0 +1,37 @@
+# ── Credentials — NEVER bake into Docker image ────────────────────────────
+.env
+.env.*
+!.env.example
+service_account.json
+*.json
+note.txt
+
+# ── Dev/test only — not needed in production image ─────────────────────────
+test_*
+*.log
+.claude/
+.agents/
+.vscode/
+venv/
+.venv/
+
+# ── Docs / reference material — not part of the runtime agent ─────────────
+*.md
+*.gs
+agent_requirement.txt
+
+# ── Python artefacts ───────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# ── Git/IDE ────────────────────────────────────────────────────────────────
+.git/
+.gitignore
+.gitattributes
+
+# ── MCP ───────────────────────────────────────────────────────────────────
+.mcp.json

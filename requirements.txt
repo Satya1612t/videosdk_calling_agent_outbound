@@ -1,0 +1,8 @@
+videosdk-agents[silero,turn_detector]>=1.0.0
+videosdk-plugins-anthropic
+videosdk-plugins-sarvamai
+scipy
+anthropic
+python-dotenv
+gspread
+google-auth

@@ -1,0 +1,10 @@
+agent:
+  id: ag_u5pfkc
+  name: voice_calling_outbound
+build:
+  image: vcr.videosdk.live/6a345caabf2f9d07dd6fdfbe/voice_calling_outbound:v1
+deploy:
+  id: dep_k6g3h3
+  version: v_9rouqi
+secrets:
+  env: 42ec8a13-f41c-469a-b524-bb67423bc8e5

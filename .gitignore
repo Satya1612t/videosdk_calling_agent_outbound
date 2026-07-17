@@ -1,0 +1,44 @@
+# ── Credentials — NEVER commit ────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+test_*
+note.txt
+service_account.json
+
+# ── Empty tool-created artifact dirs ───────────────────────────────────────
+.agents/
+
+# ── Local test/run logs ────────────────────────────────────────────────────
+*.log
+
+# ── Python artefacts ───────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# ── Virtual environment ────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── IDE / editor ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Claude AI workspace ────────────────────────────────────────────────────
+.claude/
+
+# ── MCP config ────────────────────────────────────────────────────────────
+.mcp.json
+
+# ── OS ────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
